@@ -52,6 +52,7 @@ Basic listing with different job boards to find remote jobs.
 - [Remote1st](https://www.remote1stjobs.com/) - Remote jobs across the USA, UK, Canada, Europe and Australia, with a hire-from country check on every listing.
 - [AI Gig Scout](https://aigigscout.com) - Free listing site for remote AI training, data annotation and evaluation gigs.
 - [RoleWeek](https://roleweek.com/remote/) - Remote developer and tech jobs open to the US or Canada, posted in the last 7 days and read from employers' own careers pages; each role leaves after 7 days. Free, no account.
+- [RoleFinder](https://jobsdato.com/jobs/remote) - Remote roles read from employers' own career pages, by role and country, updated every few hours. Free to browse; search needs a free account.
 
 ## Freelancing
 - [Skillbridge](http://www.skillbridge.co/)
