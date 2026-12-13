@@ -45,7 +45,7 @@ Basic listing with different job boards to find remote jobs.
 - [EuroJobs.ai](https://eurojobs.ai/) - 28,000+ IT jobs across Europe aggregated hourly from employers' own career pages, with visa sponsorship, remote and English-speaking team filters.
 - [RobotTraining.jobs](https://robottraining.jobs/remote-robot-training-jobs)
 - [Remotejobify](https://remotejobify.app/) - Remote jobs listed by the countries they hire from, each with the line from the post that proves it.
-- [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
+- [remoteYes](https://remoteyes.io/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
 - [Stafka](https://stafka.com/remote-jobs/) - Remote jobs open to applicants in Ukraine, Georgia, Armenia and Kazakhstan, with hours in local time; free for candidates.
 - [JobsInCrypto](https://jobsincrypto.net/) - 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free.
 - [NodJobs](https://nodjobs.com/) - Free remote jobs for job seekers in the US. Every listing is rechecked around the clock and taken down once the company closes it; pay range on most listings, apply on the company's own page, no signup.
