@@ -48,11 +48,13 @@ Basic listing with different job boards to find remote jobs.
 - [HeyRole](https://heyrole.ai/) - Remote job board with location and role filters, an AI job-search assistant, and links to original postings.
 - [Stafka](https://stafka.com/remote-jobs/) - Remote jobs open to applicants in Ukraine, Georgia, Armenia and Kazakhstan, with hours in local time; free for candidates.
 - [JobsInCrypto](https://jobsincrypto.net/) - 1,000+ manually checked crypto and web3 jobs, plus a talent pool: create an anonymous profile and companies message you first. Free.
+- [CareerBoom](https://careerboom.ai/) - AI job search workspace with global remote job matching, ATS resume & cover letter builder, application tracker, and Auto Apply.
 - [NodJobs](https://nodjobs.com/) - Free remote jobs for job seekers in the US. Every listing is rechecked around the clock and taken down once the company closes it; pay range on most listings, apply on the company's own page, no signup.
 - [Remote1st](https://www.remote1stjobs.com/) - Remote jobs across the USA, UK, Canada, Europe and Australia, with a hire-from country check on every listing.
 - [AI Gig Scout](https://aigigscout.com) - Free listing site for remote AI training, data annotation and evaluation gigs.
 - [RoleWeek](https://roleweek.com/remote/) - Remote developer and tech jobs open to the US or Canada, posted in the last 7 days and read from employers' own careers pages; each role leaves after 7 days. Free, no account.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Free, no signup.
+- [Health Vietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) - Free healthcare, clinical data, and HealthTech job board with 62 remote/hybrid roles in Vietnam (3,473 total listings), no signup required to browse, plus open-source [Agent Skills & zero-auth MCP](https://github.com/healthvietnam/healthvietnam.com).
 
 ## Freelancing
 - [Skillbridge](http://www.skillbridge.co/)
