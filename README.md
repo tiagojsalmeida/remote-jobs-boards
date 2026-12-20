@@ -56,8 +56,9 @@ Basic listing with different job boards to find remote jobs.
 - [RoleFinder](https://jobsdato.com/jobs/remote) - Remote roles read from employers' own career pages, by role and country, updated every few hours. Free to browse; search needs a free account.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Free, no signup.
 - [Health Vietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) - Free healthcare, clinical data, and HealthTech job board with 62 remote/hybrid roles in Vietnam (3,473 total listings), no signup required to browse, plus open-source [Agent Skills & zero-auth MCP](https://github.com/healthvietnam/healthvietnam.com).
+- [Jobicy](https://jobicy.com) - Remote jobs with salary ranges; free no-key API and MCP server.
 
-## Freelancing
+ ## Freelancing
 - [Skillbridge](http://www.skillbridge.co/)
 - [Fiverr](https://www.fiverr.com/)
 - [Upwork](https://www.upwork.com/)
