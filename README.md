@@ -73,7 +73,6 @@ Basic listing with different job boards to find remote jobs.
 - [chainjobs](https://chainjobs.app/) - Free Web3 and freelance job board with direct chat and 0% platform commission
 - [JobList.io](https://joblist.io/) - Network of 12 specialized niche job boards covering tech, data, engineering, product, design, cybersecurity, marketing, sales, finance, support, HR, and recruiting with remote filters and quarterly hiring reports
 
-
 [more job boards](https://github.com/lukasz-madon/awesome-remote-job#job-boards).
 
 
