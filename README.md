@@ -71,6 +71,7 @@ Basic listing with different job boards to find remote jobs.
 - [Freel](http://www.freel.ca)
 - [GigFish](https://gig.fish/discover) - Directory of gig platforms: remote AI training, paid research studies, user testing
 - [chainjobs](https://chainjobs.app/) - Free Web3 and freelance job board with direct chat and 0% platform commission
+- [FreshRemoteRoles](https://freshremoteroles.com/) - Jobs checked for fully remote work, directly from company career pages
 
 [more job boards](https://github.com/lukasz-madon/awesome-remote-job#job-boards).
 
