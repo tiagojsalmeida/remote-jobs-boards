@@ -57,6 +57,7 @@ Basic listing with different job boards to find remote jobs.
 - [Human Input](https://humaninput.work/) - Remote AI training roles from micro1, Mercor, Turing, Meridial and Prolific, with the weekly pay worked out (rate × hours) and the countries that can apply. Free, no signup.
 - [Health Vietnam Jobs](https://healthvietnam.com/jobs/location/hybrid) - Free healthcare, clinical data, and HealthTech job board with 62 remote/hybrid roles in Vietnam (3,473 total listings), no signup required to browse, plus open-source [Agent Skills & zero-auth MCP](https://github.com/healthvietnam/healthvietnam.com).
 - [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
+- [BellAveGo Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs) - Remote attorney, in-house, paralegal and compliance jobs in the US, read once a day from employers' career sites. Free to browse; applying needs a free account.
 
 ## Freelancing
 - [Skillbridge](http://www.skillbridge.co/)
